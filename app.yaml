@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: nxls379
+owner: 379nxls
+package: .
